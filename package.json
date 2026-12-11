@@ -1,0 +1,9 @@
+{
+  "name": "whos-tunes",
+  "version": "0.1.0",
+  "description": "Who's Tunes - a Jackbox-style music guessing party game. TV host screen, phones join with a room code.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "socket.io": "^4.7.5" }
+}
