@@ -429,7 +429,7 @@ function lobby() {
   const local = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   app.innerHTML =
     '<div class="center">' + logoHtml(64) + '</div>' +
-    '<div class="join">On your phone go to <b>' + esc(location.host) + '</b> and enter</div>' +
+    '<div class="join">On your phone go to <b>' + esc(location.host) + '</b>, tap <b>Join a game</b> and enter</div>' +
     (local ? '<div class="warn">⚠️ Phones can\'t use "localhost". Open this page using your computer\'s IP address instead (like 192.168.1.25:3000/host.html).</div>' : '') +
     '<div class="code">' + esc(S.code) + '</div>' +
     '<div id="plist" class="plist"></div>' +

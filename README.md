@@ -20,8 +20,7 @@ npm install
 npm start
 ```
 
-- TV: open `http://<your-computer-ip>:3000/host.html`
-- Phones: open `http://<your-computer-ip>:3000` on the same Wi-Fi and enter the room code
+Open `http://<your-computer-ip>:3000` and pick **Host a game** (TV or computer) or **Join a game** (phones, same Wi-Fi, then enter the room code).
 
 ## Deploy (Render)
 - Build command: `npm install`
